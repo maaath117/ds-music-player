@@ -1,0 +1,4 @@
+*.exe
+*.o
+music-play/music_player
+__pycache__/
